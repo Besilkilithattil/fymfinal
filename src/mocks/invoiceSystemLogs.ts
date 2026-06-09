@@ -1,0 +1,36 @@
+export interface InvoiceSystemLog {
+  id: number;
+  dateTime: string;
+  gym: string;
+  userName: string;
+  role: string;
+  invoiceNo: string;
+  action: "Invoice Edited" | "Invoice Created" | "Invoice Cancelled" | "Invoice Viewed" | "Invoice Printed" | "Invoice Deleted";
+  details: string;
+  ipAddress: string;
+  device: string;
+  status: "Success" | "Failed" | "Pending";
+}
+
+export const invoiceSystemLogs: InvoiceSystemLog[] = [
+  { id: 1, dateTime: "2026-06-06 09:30:15", gym: "Gold Fitness Manila", userName: "Anna Lim", role: "Accountant", invoiceNo: "INV-2026-003", action: "Invoice Edited", details: "Due Date changed from 2026-06-20 to 2026-07-05 | Notes updated", ipAddress: "203.177.12.51", device: "Firefox / Mac", status: "Success" },
+  { id: 2, dateTime: "2026-06-12 14:15:22", gym: "Gold Fitness Manila", userName: "David Reyes", role: "Manager", invoiceNo: "INV-2026-006", action: "Invoice Edited", details: "Discount added: ₱500 | Total reduced to ₱12,000 | Due reduced to ₱4,000", ipAddress: "203.177.12.49", device: "Firefox / Mac", status: "Success" },
+  { id: 3, dateTime: "2026-06-19 10:00:05", gym: "Gold Fitness Manila", userName: "Carlos Reyes", role: "Gym Owner", invoiceNo: "INV-2026-009", action: "Invoice Edited", details: "Item upgraded: PT 3 Months → PT 6 Months | Subtotal: ₱20,000 → ₱35,000", ipAddress: "203.177.12.45", device: "Chrome / Windows", status: "Success" },
+  { id: 4, dateTime: "2026-06-05 11:20:10", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-002", action: "Invoice Edited", details: "Due Date extended: 2026-06-16 → 2026-06-30", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 5, dateTime: "2026-06-02 16:45:00", gym: "Gold Fitness Manila", userName: "Anna Lim", role: "Accountant", invoiceNo: "INV-2026-004", action: "Invoice Edited", details: "Status auto-changed: Unpaid → Overdue | Notes added: reminder sent", ipAddress: "203.177.12.51", device: "Firefox / Mac", status: "Success" },
+  { id: 6, dateTime: "2026-06-13 09:00:30", gym: "Gold Fitness Manila", userName: "David Reyes", role: "Manager", invoiceNo: "INV-2026-007", action: "Invoice Edited", details: "Item upgraded: VIP 6 Months → VIP 12 Months | Total: ₱25,000 → ₱45,000", ipAddress: "203.177.12.49", device: "Firefox / Mac", status: "Success" },
+  { id: 7, dateTime: "2026-06-02 10:30:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-001", action: "Invoice Edited", details: "Notes added: GCash transaction verified", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 8, dateTime: "2026-06-01 08:15:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-001", action: "Invoice Created", details: "New invoice created for John Michael Santos | Premium Membership ₱18,500 | Paid in full", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 9, dateTime: "2026-06-02 08:30:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-002", action: "Invoice Created", details: "New invoice created for Maria Clara Reyes | Standard Membership ₱12,500 | Partial: ₱10,000 paid", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 10, dateTime: "2026-06-05 09:00:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-003", action: "Invoice Created", details: "New invoice created for Carlos Antonio Cruz | Premium Membership ₱18,500 | Unpaid", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 11, dateTime: "2026-06-10 14:00:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-006", action: "Invoice Created", details: "New invoice created for Jennifer Tan | Standard Membership ₱12,500 | Partial: ₱8,000 paid", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 12, dateTime: "2026-06-12 11:00:00", gym: "Gold Fitness Manila", userName: "Carlos Reyes", role: "Gym Owner", invoiceNo: "INV-2026-007", action: "Invoice Created", details: "New invoice created for Patrick Dela Cruz | VIP Membership ₱25,000 | Paid in full", ipAddress: "203.177.12.45", device: "Chrome / Windows", status: "Success" },
+  { id: 13, dateTime: "2026-06-15 10:00:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-008", action: "Invoice Created", details: "New invoice created for Diana Santos | Standard Membership ₱12,500 | Paid in full", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 14, dateTime: "2026-06-18 09:30:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-009", action: "Invoice Created", details: "New invoice created for Kristine Garcia | PT Subscription 3 Months ₱20,000 | Partial: ₱15,000 paid", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 15, dateTime: "2026-06-20 11:00:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-010", action: "Invoice Created", details: "New invoice created for Monica Fernandez | Premium Membership ₱18,500 | Paid in full", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 16, dateTime: "2026-06-04 15:30:00", gym: "Gold Fitness Manila", userName: "Carlos Reyes", role: "Gym Owner", invoiceNo: "INV-2026-004", action: "Invoice Viewed", details: "Invoice viewed by Gym Owner — overdue follow-up", ipAddress: "203.177.12.45", device: "Chrome / Windows", status: "Success" },
+  { id: 17, dateTime: "2026-06-08 10:00:00", gym: "Gold Fitness Manila", userName: "Anna Lim", role: "Accountant", invoiceNo: "INV-2026-005", action: "Invoice Printed", details: "Invoice printed for member record — Rafaelito Mendoza", ipAddress: "203.177.12.51", device: "Firefox / Mac", status: "Success" },
+  { id: 18, dateTime: "2026-06-14 09:00:00", gym: "Gold Fitness Manila", userName: "David Reyes", role: "Manager", invoiceNo: "INV-2026-008", action: "Invoice Viewed", details: "Invoice viewed by Manager — verifying payment status", ipAddress: "203.177.12.49", device: "Firefox / Mac", status: "Success" },
+  { id: 19, dateTime: "2026-06-07 14:00:00", gym: "Gold Fitness Manila", userName: "Jenny Santos", role: "Receptionist", invoiceNo: "INV-2026-003", action: "Invoice Viewed", details: "Invoice viewed — checking payment status for member follow-up", ipAddress: "203.177.12.46", device: "Chrome / Android", status: "Success" },
+  { id: 20, dateTime: "2026-06-11 11:00:00", gym: "Gold Fitness Manila", userName: "Carlos Reyes", role: "Gym Owner", invoiceNo: "INV-2026-006", action: "Invoice Viewed", details: "Invoice viewed by Gym Owner — reviewing partial payment case", ipAddress: "203.177.12.45", device: "Chrome / Windows", status: "Success" },
+];
